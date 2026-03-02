@@ -32,5 +32,10 @@ public class EstudanteController {
         return service.create(estudante);
     }
 
+    @GetMapping("/{id}")
+    public EstudanteModel findById(@PathVariable Long id){
+        return service.findById(id);
+    }
+
 
 }
